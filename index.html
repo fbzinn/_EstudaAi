@@ -6,10 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="estudai.png">
     <title>Estuda Aí</title>
-    <!--FONTE MONTSERRAT-->
+    <!--FONTE MONTSERRAT BOLD-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <!--FONTE MONTSERRAT MEDIUM-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 
     <style>
         body {
@@ -64,20 +69,20 @@
         
         <div class="logo_titulo">
         <img src="estudai.png" alt="Logo Estuda Aí" class="logo">
-        <h1>Estuda Aí</h1>
+        <h1>Estuda<span style="color: #2563EB;">Aí</span></h1>
         </div>
         <nav>
         <div class="botoes_nav">
-            <button type="button">Início</button>
-            <button type="button">Explorar</button>
-            <button type="button">Planos</button>
-            <button type="button">Sobre nós</button>
+            <button class="button">Início</button>
+            <button class="button">Explorar</button>
+            <button class="button">Planos</button>
+            <button class="button">Sobre nós</button>
         </div>
         </nav>
 
         <div class="botoes_login">
-            <button type="button">Entrar</button>
-            <button type="button">Criar conta</button>
+            <button class="button">Entrar</button>
+            <button class="button" id="b_criar">Criar conta</button>
         </div>
 
     </header>
@@ -100,8 +105,24 @@
             gap: 10px;
             grid-column: 1;
             justify-self: start;
-        }
+         }
 
+         .button {
+            background-color: transparent;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-family: Montserrat, sans-serif;
+            font-weight: 500;
+        }   
+        
+        .button#b_criar {
+            background-color:#2563EB;
+            color: white;
+        }
+        
         .botoes_nav {
             display: flex;
             align-items: center;
@@ -121,10 +142,63 @@
     </body>
 
     <main>
+        <div class="texto_principal">
         <h1>Conteúdo que conecta.<br>Aprendizado que<br> <span style="color: #2563EB;">transforma</span>.</h1>
-        <p>Aulas, exercícios e materiais feitos para te ajudar e aprender de verdade.</p>
-        <button type="button">Comece agora</button>
-        <button type="button">Explorar conteúdos</button>
+        <p>Aulas, exercícios e materiais feitos para<br> te ajudar e aprender de verdade.</p>
+        </div>
+        <button class="button" id="b_comecar">Comece agora</button>
+        <button class="button" id="b_explorar">Explorar conteúdos</button>
+        <div class="texto_secundario1">
+            <img src="chapeu.png" alt="Logo de Chapéu" class="logo" width="50px" height="50px">
+            <h2>Conteúdos organizados<br><span style="font-weight: 500;">por disciplina e assunto</span></h2>
+        </div>
+        <div class="texto_secundario2">
+            <img src="progresso.png" alt="Logo de Progresso" class="logo" width="50px" height="50px">
+            <h2>Acompanhe seu progresso<br><span style="font-weight: 500;">e continue evoluindo</span></h2>
+        </div>
+
+        <style>
+            .button#b_comecar {
+                background-color: #2563EB;
+                color: white;
+            }
+            .button#b_explorar {
+                background-color: transparent;
+                color: white;
+                border: 2px solid #2563EB;
+            }
+            .texto_principal {
+                margin-bottom: 10px;
+                font-size: 20px;
+            }
+            .texto_secundario1 {
+                margin-top: 40px;
+                font-size: 12px;
+                border: 1px dashed #2563EB;
+                border-radius: 5px;
+                width: 325px;
+                justify-content: center;
+                text-align: center;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                grid-column: 1;
+            }
+
+            .texto_secundario2 {
+                margin-top: 20px;
+                font-size: 12px;
+                border: 1px dashed #2563EB;
+                border-radius: 5px;
+                width: 325px;
+                justify-content: center;
+                text-align: center;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                grid-column: 1;
+            }
+        </style>
     </main>
 
     <footer>

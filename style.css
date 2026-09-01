@@ -92,6 +92,31 @@ body {
             justify-self: end;
         }
 
+        .plano1 {
+            background-color: #2563EB;
+            color: white;
+            border: 0.5px solid white;
+            border-radius: 10px;
+            padding: 10px 20px;
+            width: 30%;
+        }
+
+        .titulo_p1 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        .button#b_escolher {
+            background-color: #2563EB;
+            color: white;
+            border: 0.5px solid white;
+            cursor: pointer;
+            display: block;
+            margin: 0 auto;
+        }
+
         .button#b_comecar {
                 background-color: #2563EB;
                 color: white;

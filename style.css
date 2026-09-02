@@ -92,29 +92,43 @@ body {
             justify-self: end;
         }
 
-        .plano1 {
+        .perdas {
+            margin-top: auto;
+            font-size: 20px;
+            text-align: center;
+        }
+
+        .planos {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            align-items: stretch;
+            gap: 24px;
+        }
+        
+        .plano1, .plano2, .plano3 {
             background-color: #2563EB;
             color: white;
             border: 0.5px solid white;
             border-radius: 10px;
             padding: 10px 20px;
-            width: 30%;
+            display: flex;              
+            flex-direction: column;
         }
 
-        .titulo_p1 {
+        .titulo_p1, .titulo_p2, .titulo_p3 {
             font-size: 20px;
             font-weight: bold;
             margin-bottom: 10px;
             text-align: center;
         }
         
-        .button#b_escolher {
+        .button#b_escolher1, .button#b_escolher2, .button#b_escolher3 {
             background-color: #2563EB;
             color: white;
             border: 0.5px solid white;
             cursor: pointer;
             display: block;
-            margin: 0 auto;
+            margin: auto auto 0;
         }
 
         .button#b_comecar {

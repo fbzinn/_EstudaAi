@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="estudai.png">
+    <title>Estuda Aí</title>
+    <!--FONTE MONTSERRAT BOLD-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <!--FONTE MONTSERRAT MEDIUM-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        
+        <div class="logo_titulo">
+        <img src="estudai.png" alt="Logo Estuda Aí" class="logo">
+        <h1>Estuda<span style="color: #2563EB;">Aí</span></h1>
+        </div>
+        <nav>
+        <div class="botoes_nav">
+            <button class="button">Início</button>
+            <button class="button">Explorar</button>
+            <button class="button"><span style="color: #2563EB;">Planos</span></button>
+            <button class="button">Sobre nós</button>
+        </div>
+        </nav>
+
+        <div class="botoes_login">
+            <button class="button">Entrar</button>
+            <button class="button" id="b_criar">Criar conta</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="criar_conta">
+            <h2>Criar Conta</h2>
+                <label for="nome_criar">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+                <br>
+                <label for="email_criar">Email:</label>
+                <input type="email" id="email_criar" name="email" placeholder="exemplo@email.com" required>
+                <br>
+                <label for="senha_criar">Senha:</label>
+                <input type="password" id="senha_criar" name="senha" minlength="7" required>
+                <br>
+                <button class="button" type="submit">Criar Conta</button>
+        </div>
+
+        <div class="entrar_conta">
+            <h2>Já tem uma conta?</h2>
+                <br>
+                <label for="email_login">Email:</label>
+                <input type="email" id="email_login" name="email" placeholder="exemplo@email.com" required>
+
+                <label for="senha_login">Senha:</label>
+                <input type="password" id="senha_login" name="senha" minlength="7" required>
+                <button class="button" type="submit">Entrar</button>
+        </div>
+    </main>
+    
+</body>
+</html>

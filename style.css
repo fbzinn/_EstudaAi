@@ -169,6 +169,14 @@ body {
                 border-radius: 5px;
             }
 
+            .criar_conta, .entrar_conta {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 10px;
+                padding: 10px;
+            }
+            
             footer ul {
             list-style-type: none;
             padding: 0;

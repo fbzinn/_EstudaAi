@@ -200,6 +200,7 @@ body {
                 border: 2.5px solid #2563EB;
                 border-radius: 5px;
                 background-color: transparent;
+                color: white;
             }
 
             button[type="submit"] {

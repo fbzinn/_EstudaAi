@@ -169,12 +169,47 @@ body {
                 border-radius: 5px;
             }
 
-            .criar_conta, .entrar_conta {
+            .conta {
                 display: flex;
+                flex-direction: row;
+                align-items: stretch;
                 justify-content: center;
-                align-items: center;
-                gap: 10px;
-                padding: 10px;
+                gap: 2rem;
+                margin: 3rem auto;
+            }
+
+            section[class="login1"], section[class="login2"] {
+                flex: 1 1 350px;
+                display: flex;
+                flex-direction: column;
+                border: 2px solid #2563EB;
+                padding: 2rem;
+                border-radius: 10px;
+                box-sizing: border-box;
+            }
+
+            section.login1 button[type="submit"],
+            section.login2 button[type="submit"] {
+                margin-top: auto;
+                align-self: center;
+            }
+
+            input[type="text"], input[type="email"], input[type="password"] {
+                width: 100%;
+                padding: 0.3rem;
+                border: 2.5px solid #2563EB;
+                border-radius: 5px;
+                background-color: transparent;
+            }
+
+            button[type="submit"] {
+                background-color: #2563EB;
+                color: white;
+                border: none;
+                padding: 0.5rem 1rem;
+                border-radius: 5px;
+                cursor: pointer;
+                margin-top: 10px;
             }
             
             footer ul {

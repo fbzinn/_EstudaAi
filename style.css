@@ -1,13 +1,44 @@
-body {
+        
+:root {
+  --cor-fundo: #0F172A;
+  --cor-primaria: #2563eb;
+  --cor-primaria-hover: #1d4ed8;
+  --cor-texto: #ffffff;
+  --cor-texto-secundario: #94a3b8;
+  --cor-borda: #2563eb;
+  --cor-input: #111827;
+
+  --cor-titulos: #ffffff;
+}
+        
+        
+        
+        
+        
+        button:hover {
+            border: 2px double var(--cor-texto);
+            transform: scale(0.95);
+            transition: transform 0.5s ease;
+        }
+        
+        input:hover,
+        textarea:hover {
+            border: 4px double var(--cor-texto);
+            border-color: var(--cor-texto);
+            transition: transform 0.5s ease;     
+        }
+        
+        
+        body {
             font-family: Montserrat, sans-serif;
             display: left; 
             margin: 0px;
             padding: 0;
-            background-color: #0F172A;
+            background-color: var(--cor-fundo);
         }
 
         header {
-            background-color: #0F172A;
+            background-color: (var(--cor-fundo));
             font-family: Montserrat, sans-serif;
             color: white;
             padding: 20px;
@@ -24,7 +55,7 @@ body {
         }
 
         nav {
-            background-color: #0F172A;
+            background-color: var(--cor-fundo);
             padding: 10px;
         }
 
@@ -34,7 +65,7 @@ body {
         }
 
         footer {
-            background-color: #0F172A;
+            background-color: var(--cor-fundo);
             color: white;
             text-align: center;
             padding: 10px 0;
@@ -44,7 +75,7 @@ body {
         }
 
         header {
-            background-color: #0F172A;
+            background-color: var(--cor-fundo);
             padding: 10px 20px;
             display: grid;
             grid-template-columns: 1fr 1fr 1fr;
@@ -72,7 +103,7 @@ body {
         }   
         
         .button#b_criar {
-            background-color:#2563EB;
+            background-color:var(--cor-primaria);
             color: white;
         }
         
@@ -106,7 +137,7 @@ body {
         }
         
         .plano1, .plano2, .plano3 {
-            background-color: #2563EB;
+            background-color: var(--cor-primaria);
             color: white;
             border: 0.5px solid white;
             border-radius: 10px;
@@ -123,7 +154,7 @@ body {
         }
         
         .button#b_escolher1, .button#b_escolher2, .button#b_escolher3 {
-            background-color: #2563EB;
+            background-color: var(--cor-primaria);
             color: white;
             border: 0.5px solid white;
             cursor: pointer;
@@ -132,13 +163,13 @@ body {
         }
 
         .button#b_comecar {
-                background-color: #2563EB;
+                background-color: var(--cor-primaria);
                 color: white;
             }
             .button#b_explorar {
                 background-color: transparent;
                 color: white;
-                border: 2px solid #2563EB;
+                border: 2px solid var(--cor-borda);
             }
             .texto_principal {
                 margin-bottom: 10px;
@@ -165,7 +196,7 @@ body {
                 gap: 10px;
                 width: 325px;
                 font-size: 12px;
-                border: 1px dashed #2563EB;
+                border: 1px dashed var(--cor-borda);
                 border-radius: 5px;
             }
 
@@ -182,7 +213,7 @@ body {
                 flex: 1 1 350px;
                 display: flex;
                 flex-direction: column;
-                border: 2px solid #2563EB;
+                border: 2px solid var(--cor-borda);
                 padding: 2rem;
                 border-radius: 10px;
                 box-sizing: border-box;
@@ -197,14 +228,14 @@ body {
             input[type="text"], input[type="email"], input[type="password"] {
                 width: 100%;
                 padding: 0.3rem;
-                border: 2.5px solid #2563EB;
+                border: 2px solid var(--cor-borda);
                 border-radius: 5px;
                 background-color: transparent;
                 color: white;
             }
 
             button[type="submit"] {
-                background-color: #2563EB;
+                background-color: var(--cor-primaria);
                 color: white;
                 border: none;
                 padding: 0.5rem 1rem;

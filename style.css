@@ -243,8 +243,56 @@
                 cursor: pointer;
                 margin-top: 10px;
             }
+
+            .titulo_ex {
+                display: grid;
+                margin-top: 2rem;
+                text-align: center;
+                justify-content: center;
+            }
             
-            footer ul {
+            /*mexem nos cards de disciplinas*/
+            .cards_disciplinas { 
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 1rem;
+                margin-top: 2rem;
+            }
+            
+            .c1, .c2, .c3 {
+                display: grid;
+                border: 2px solid var(--cor-borda);
+                border-radius: 5px;
+                background-color: rgba(255, 255, 255, 0.05);
+            }
+            
+            .pesquisa_ex {
+                width: 70%;
+                margin: 0 auto;
+                margin-top: 2rem;
+            }
+
+            .continue_ex {
+                margin-top: 2.5rem;
+            }
+
+            .img_disciplinas {
+                width: 75px;
+                height: 75px;
+                align-items: center;
+                border-radius: 20px;
+                padding: 20px;
+            }
+
+            .info_disciplinas {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                padding: 20px;
+            }
+            /*mexem nos cards de disciplinas*/
+            
+            footer ul, .disciplinas_ex ul {
             list-style-type: none;
             padding: 0;
             margin: 0;

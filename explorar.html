@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estuda Aí - Planos</title>
+    <link rel="icon" type="image/png" href="estudai.png">
+    <!--FONTE MONTSERRAT BOLD-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <!--FONTE MONTSERRAT MEDIUM-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        
+        <div class="logo_titulo">
+        <img src="estudai.png" alt="Logo Estuda Aí" class="logo">
+        <h1>Estuda<span style="color: #2563EB;">Aí</span></h1>
+        </div>
+        <nav>
+        <div class="botoes_nav">
+            <button class="button">Início</button>
+            <button class="button"><span style="color: #2563EB;">Explorar</span></button>
+            <button class="button">Planos</button>
+            <button class="button">Sobre nós</button>
+        </div>
+        </nav>
+
+        <div class="botoes_login">
+            <button class="button">Entrar</button>
+            <button class="button" id="b_criar">Criar conta</button>
+        </div>
+    </header>
+
+<main>
+      <section class="titulo_ex">
+        <h1>O que você deseja <span style="color: #2563EB;">estudar hoje?</span></h1>
+        <p>Encontre aulas, exercícios e trilhas completas para o seu objetivo.</p>
+      </section> 
+
+      <section class="pesquisa_ex">
+        <label for="bar_pesquisa_ex"></label>
+        <input type="text" id="pesquisa" name="pesquisa" placeholder="Busque por disciplinas, assunto ou tema...">
+      </section>
+
+      <section class="continue_ex">
+        <h2>Continue de onde parou...</h2>
+        <p>Suas últimas aulas e exercícios em andamento:</p>
+      </section>
+
+      <section class="disciplinas_ex">
+        <div class="tit_disciplinas">
+            <h2>Disciplinas</h2>
+            <p>Escolha uma matéria e comece a estudar agora.</p>
+        </div>
+        <ul class="cards_disciplinas">
+            <li class="c1">
+                <a href="matematica.html">
+                <img class="img_disciplinas" src="matematica.png" alt="Matemática">
+                <div class="info_disciplinas">
+                <h3>Matemática</h3>
+                <p>x aulas - y exercícios</p>
+                </div>
+                </a>
+            </li>
+            <li class="c2">
+                <a href="fisica.html">
+                <img class="img_disciplinas" src="fisica.png" alt="Física">
+                <div class="info_disciplinas">
+                <h3>Física</h3>
+                <p>x aulas - y exercícios</p>
+                </div>
+                </a>
+            </li>
+            <li class="c3">
+                <a href="quimica.html">
+                <img class="img_disciplinas" src="quimica.png" alt="Química">
+                <div class="info_disciplinas">
+                <h3>Química</h3>
+                <p>x aulas - y exercícios</p>
+                </div>
+                </a>
+            </li>
+        </ul>
+      </section>
+</main>
+</body>
+</html>
